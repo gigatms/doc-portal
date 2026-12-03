@@ -1,0 +1,487 @@
+{
+  "DF700A_DF710A.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_DF700A_DF710A_EU_Doc",
+        "download_file": "DF700A_DF710A.pdf",
+        "family": "RFID Reader",
+        "label": "DF700A series",
+        "models": "DF700A",
+        "published": "27 October 2026",
+        "source_file": "DF700A_DF710A.pdf"
+      },
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_DF700A_DF710A_EU_Doc",
+        "download_file": "DF700A_DF710A.pdf",
+        "family": "RFID Reader",
+        "label": "DF710A series",
+        "models": "DF710A",
+        "published": "27 October 2026",
+        "source_file": "DF700A_DF710A.pdf"
+      }
+    ],
+    "sha256": "4a5af9a1243b8719e1abb4616863da56a10f1d83f1777a06d411ac7e4c4409a3"
+  },
+  "DSP920_DSP930_DSP940.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_DSP920_DSP930_DSP940_EU_Doc",
+        "download_file": "DSP920_DSP930_DSP940.pdf",
+        "family": "Display",
+        "label": "DSP920 series",
+        "models": "DSP920",
+        "published": "12 November 2026",
+        "source_file": "DSP920_DSP930_DSP940.pdf"
+      },
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_DSP920_DSP930_DSP940_EU_Doc",
+        "download_file": "DSP920_DSP930_DSP940.pdf",
+        "family": "Display",
+        "label": "DSP930 series",
+        "models": "DSP930",
+        "published": "12 November 2026",
+        "source_file": "DSP920_DSP930_DSP940.pdf"
+      },
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_DSP920_DSP930_DSP940_EU_Doc",
+        "download_file": "DSP920_DSP930_DSP940.pdf",
+        "family": "Display",
+        "label": "DSP940 series",
+        "models": "DSP940",
+        "published": "12 November 2026",
+        "source_file": "DSP920_DSP930_DSP940.pdf"
+      }
+    ],
+    "sha256": "589970bd6b6d2de682298ae52c2aec62e92b5aa72abf6b260cf652e4be50ac9f"
+  },
+  "DT105.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_DT105_EU_Doc",
+        "download_file": "DT105.pdf",
+        "family": "Cash Drawer Trigger",
+        "label": "DT105 series",
+        "models": "DT105",
+        "published": "30 September 2026",
+        "source_file": "DT105.pdf"
+      }
+    ],
+    "sha256": "b9e0c11c639e4b0a1aa4a1c61aff53cbbd63ac2becd0cde9f4d439ed30df01af"
+  },
+  "ER750A.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_ER750A_EU_Doc",
+        "download_file": "ER750A.pdf",
+        "family": "RFID Reader",
+        "label": "ER750A series",
+        "models": "ER750A",
+        "published": "30 September 2026",
+        "source_file": "ER750A.pdf"
+      }
+    ],
+    "sha256": "6109d0b072710ff76fd38c683ebe0e87091676f2bff5cc61280114af8e30f77f"
+  },
+  "FL20.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_FL20_EU_Doc",
+        "download_file": "FL20.pdf",
+        "family": "RFID Reader",
+        "label": "FL20 series",
+        "models": "FL20",
+        "published": "2 October 2026",
+        "source_file": "FL20.pdf"
+      }
+    ],
+    "sha256": "992d9d13d9577c609542f8f79f377cb14e990918ded99a448cb242492fd34535"
+  },
+  "FL20S.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_FL20S_EU_Doc",
+        "download_file": "FL20S.pdf",
+        "family": "RFID Reader",
+        "label": "FL20S series",
+        "models": "FL20S",
+        "published": "2 October 2026",
+        "source_file": "FL20S.pdf"
+      }
+    ],
+    "sha256": "52a10aad9db11c5d9ee53027ac46a685dd7ccc8bc92c21dd075b47668dcd49d1"
+  },
+  "GP20.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_GP20_EU_Doc",
+        "download_file": "GP20.pdf",
+        "family": "RFID Reader",
+        "label": "GP20 series",
+        "models": "GP20",
+        "published": "30 September 2026",
+        "source_file": "GP20.pdf"
+      }
+    ],
+    "sha256": "30ab05948866d881973b642fb6a1bd59717238de165f5f515999b743efef9aca"
+  },
+  "GP30.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_GP30_EU_Doc",
+        "download_file": "GP30.pdf",
+        "family": "RFID Reader",
+        "label": "GP30 series",
+        "models": "GP30",
+        "published": "30 September 2026",
+        "source_file": "GP30.pdf"
+      }
+    ],
+    "sha256": "23958f5e43a277a4163d614eb107b9e64f123c73959d715c6cb4bf4d308e91be"
+  },
+  "GS1100.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_GS1100_EU_Doc",
+        "download_file": "GS1100.pdf",
+        "family": "RFID Reader",
+        "label": "GS1100 series",
+        "models": "GS1100",
+        "published": "4 November 2026",
+        "source_file": "GS1100.pdf"
+      }
+    ],
+    "sha256": "c58a617d2b874c380e49c16e3ec8dccac4debce7b78a07600b900c5bbf90fce3"
+  },
+  "GS2000.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_GS2000_EU_Doc",
+        "download_file": "GS2000.pdf",
+        "family": "RFID Reader",
+        "label": "GS2000 series",
+        "models": "GS2000",
+        "published": "25 November 2026",
+        "source_file": "GS2000.pdf"
+      }
+    ],
+    "sha256": "1a090071128a0356bd7736d5c5ce8fc6ffa804221369e308c22d43fbd792460b"
+  },
+  "KB200.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_KB200_EU_Doc",
+        "download_file": "KB200.pdf",
+        "family": "USB Programmable Keyboard",
+        "label": "KB200 series",
+        "models": "KB200",
+        "published": "30 September 2026",
+        "source_file": "KB200.pdf"
+      }
+    ],
+    "sha256": "2bdd5e5812e0cba9657970a556f5b5b42f6f47539851d974dada90a7cf8c9f43"
+  },
+  "KB280_KB270_KB240.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_KB280_KB270_KB240_EU_Doc",
+        "download_file": "KB280_KB270_KB240.pdf",
+        "family": "USB Programmable Keyboard",
+        "label": "KB280 series",
+        "models": "KB280",
+        "published": "30 September 2026",
+        "source_file": "KB280_KB270_KB240.pdf"
+      },
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_KB280_KB270_KB240_EU_Doc",
+        "download_file": "KB280_KB270_KB240.pdf",
+        "family": "USB Programmable Keyboard",
+        "label": "KB270 series",
+        "models": "KB270",
+        "published": "30 September 2026",
+        "source_file": "KB280_KB270_KB240.pdf"
+      },
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_KB280_KB270_KB240_EU_Doc",
+        "download_file": "KB280_KB270_KB240.pdf",
+        "family": "USB Programmable Keyboard",
+        "label": "KB240 series",
+        "models": "KB240",
+        "published": "30 September 2026",
+        "source_file": "KB280_KB270_KB240.pdf"
+      }
+    ],
+    "sha256": "97da20379ad6a8817885b9699ab950d428b1fde084dbd5c20100717a574652a5"
+  },
+  "MF7_MR2.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MF7_MR2_EU_Doc",
+        "download_file": "MF7_MR2.pdf",
+        "family": "RFID Reader",
+        "label": "MF7 series",
+        "models": "MF7",
+        "published": "30 September 2026",
+        "source_file": "MF7_MR2.pdf"
+      },
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MF7_MR2_EU_Doc",
+        "download_file": "MF7_MR2.pdf",
+        "family": "RFID Reader",
+        "label": "MR2 series",
+        "models": "MR2",
+        "published": "30 September 2026",
+        "source_file": "MF7_MR2.pdf"
+      }
+    ],
+    "sha256": "62c79e12165456c3d9660656a10c8b7847ac392cdf2808b50cc1727c4d8e6775"
+  },
+  "MP101A.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MP101A_EU_Doc",
+        "download_file": "MP101A.pdf",
+        "family": "RFID Reader",
+        "label": "MP101A series",
+        "models": "MP101A",
+        "published": "12 November 2026",
+        "source_file": "MP101A.pdf"
+      }
+    ],
+    "sha256": "905ec032f5f966d112a82a1f386eb1062de04ca8b06a5a591128c1d86b123a6d"
+  },
+  "MP300.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MP300_EU_Doc",
+        "download_file": "MP300.pdf",
+        "family": "RFID Reader",
+        "label": "MP300 series",
+        "models": "MP300",
+        "published": "12 November 2026",
+        "source_file": "MP300.pdf"
+      }
+    ],
+    "sha256": "565d1d8ffddfdb3b5050eca4611e6905f8d017c5fdd594aea67714a00f0817d9"
+  },
+  "MP320T.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MP320T_EU_Doc",
+        "download_file": "MP320T.pdf",
+        "family": "RFID Reader",
+        "label": "MP320T series",
+        "models": "MP320T",
+        "published": "30 September 2026",
+        "source_file": "MP320T.pdf"
+      }
+    ],
+    "sha256": "1c77ac7b6db10089ecbc9d2ad95be16a42d7491284a306f0c39c9d6ff0a0f091"
+  },
+  "MR2S_MF7S.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MR2S_MF7S_EU_Doc",
+        "download_file": "MR2S_MF7S.pdf",
+        "family": "RFID Reader",
+        "label": "MR2S series",
+        "models": "MR2S",
+        "published": "3 October 2026",
+        "source_file": "MR2S_MF7S.pdf"
+      },
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_MR2S_MF7S_EU_Doc",
+        "download_file": "MR2S_MF7S.pdf",
+        "family": "RFID Reader",
+        "label": "MF7S series",
+        "models": "MF7S",
+        "published": "3 October 2026",
+        "source_file": "MR2S_MF7S.pdf"
+      }
+    ],
+    "sha256": "2765e2086ee52b833d14439b27b897cd43381a65d2468e288ce5734931bc8dfd"
+  },
+  "PCR300A_PCR300F.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_PCR300A_PCR300F_EU_Doc",
+        "download_file": "PCR300A_PCR300F.pdf",
+        "family": "RFID Reader",
+        "label": "PCR300A series",
+        "models": "PCR300A",
+        "published": "30 September 2026",
+        "source_file": "PCR300A_PCR300F.pdf"
+      },
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_PCR300A_PCR300F_EU_Doc",
+        "download_file": "PCR300A_PCR300F.pdf",
+        "family": "RFID Reader",
+        "label": "PCR300F series",
+        "models": "PCR300F",
+        "published": "30 September 2026",
+        "source_file": "PCR300A_PCR300F.pdf"
+      }
+    ],
+    "sha256": "4e9a73859d8de8aace78e1dfaf65fe28ec307564913b421857c3850ee78ab687"
+  },
+  "PCR300M.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_PCR300M_EU_Doc",
+        "download_file": "PCR300M.pdf",
+        "family": "RFID Reader",
+        "label": "PCR300M series",
+        "models": "PCR300M",
+        "published": "30 September 2026",
+        "source_file": "PCR300M.pdf"
+      }
+    ],
+    "sha256": "13852cacb23471920195f70c37f32b0fc3ff842e2402a7d9513925561dd364bd"
+  },
+  "PCR330A.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_PCR330A_EU_Doc",
+        "download_file": "PCR330A.pdf",
+        "family": "RFID Reader",
+        "label": "PCR330A series",
+        "models": "PCR330A",
+        "published": "30 September 2026",
+        "source_file": "PCR330A.pdf"
+      }
+    ],
+    "sha256": "71010c267826791d7dbede825cd268fafc5a1981b093af1f4d0f516ece0ca63c"
+  },
+  "PCR330M.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_PCR330M_EU_Doc",
+        "download_file": "PCR330M.pdf",
+        "family": "RFID Reader",
+        "label": "PCR330M series",
+        "models": "PCR330M",
+        "published": "30 September 2026",
+        "source_file": "PCR330M.pdf"
+      }
+    ],
+    "sha256": "c531c99f7bc73ec621a3759d4f93b99605d4cf261d7f4ae29ce53043c721ac64"
+  },
+  "SLR810.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_SLR810_EU_Doc",
+        "download_file": "SLR810.pdf",
+        "family": "RFID Reader",
+        "label": "SLR810 series",
+        "models": "SLR810",
+        "published": "12 November 2026",
+        "source_file": "SLR810.pdf"
+      }
+    ],
+    "sha256": "0f0ab2e1544adb4eae2fd1cc2c904995d036acba7b518b53946926b006f48cdd"
+  },
+  "TMR901.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "EMC 2014/30/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_TMR901_EU_Doc",
+        "download_file": "TMR901.pdf",
+        "family": "iButton Reader",
+        "label": "TMR901 series",
+        "models": "TMR901",
+        "published": "30 September 2026",
+        "source_file": "TMR901.pdf"
+      }
+    ],
+    "sha256": "053350d6cb77989a56b7792e6cbf6e94fde6122cb21f75c836a051cf9fea67a3"
+  },
+  "TS50.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_TS50_EU_Doc",
+        "download_file": "TS50.pdf",
+        "family": "RFID Reader",
+        "label": "TS50 series",
+        "models": "TS50",
+        "published": "25 November 2026",
+        "source_file": "TS50.pdf"
+      }
+    ],
+    "sha256": "9b757a54fa2767c9157eb38059b9f44005548be5d7ea8eab5d515ba1158ffb26"
+  },
+  "UHF880_without_WiFi.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_UHF880_without_WiFi_EU_Doc",
+        "download_file": "UHF880_without_WiFi.pdf",
+        "family": "RFID Reader",
+        "label": "UHF880 series (without WiFi)",
+        "models": "UHF880",
+        "published": "4 November 2026",
+        "source_file": "UHF880_without_WiFi.pdf"
+      }
+    ],
+    "sha256": "e0c3678a959355782e0ee996cf1fd2a7d483913b86a8e9b10d009099bc9401db"
+  },
+  "UR110.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_UR110_EU_Doc",
+        "download_file": "UR110.pdf",
+        "family": "RFID Reader",
+        "label": "UR110 series",
+        "models": "UR110",
+        "published": "30 September 2026",
+        "source_file": "UR110.pdf"
+      }
+    ],
+    "sha256": "74378fefc1ae799ea63e6cb83bf10369fc88f0c0c08b224f0c2e3a98803eae2b"
+  },
+  "UR220.pdf": {
+    "records": [
+      {
+        "applicable_legislation": "RED 2014/53/EU · RoHS 2011/65/EU · 2015/863/EU",
+        "document": "GIGA-TMS_UR220_EU_Doc",
+        "download_file": "UR220.pdf",
+        "family": "RFID Reader",
+        "label": "UR220 series",
+        "models": "UR220",
+        "published": "30 September 2026",
+        "source_file": "UR220.pdf"
+      }
+    ],
+    "sha256": "3e557470c7564b5a085a6d823ae04a5539cbd74d78a39b9b168368c7f48cc4a0"
+  }
+}
