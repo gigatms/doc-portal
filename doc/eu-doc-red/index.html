@@ -390,6 +390,21 @@
         <div id="letter-y"></div>
         <div id="letter-z"></div>
       </section>
+	  
+	  <script>
+        document.querySelectorAll('.az-nav a[href^="#"]').forEach(function (link) {
+          var targetId = link.getAttribute('href').slice(1);
+          var target = targetId ? document.getElementById(targetId) : null;
+          if (!target || target.children.length === 0) {
+            link.classList.add('disabled');
+            link.setAttribute('aria-disabled', 'true');
+            link.setAttribute('tabindex', '-1');
+            link.addEventListener('click', function (e) {
+              e.preventDefault();
+            });
+          }
+        });
+      </script>
 
       <section class="section" aria-labelledby="release-title">
         <p class="eyebrow">PUBLICATION CONTROL</p>
