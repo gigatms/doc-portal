@@ -31,6 +31,9 @@ doc.gigatms.com.tw/
 │   ├── doc.css                             # 文件目錄與 archive 樣式
 │   ├── advisory.css                        # 產品安全公告頁樣式
 │   └── GIGA-TMS_wordmark_color_transparent.png
+├── data/
+│   ├── .eu_doc_parse_cache.json            # sha256 快取檔
+│   └── eu_doc_records.json                 # 已解析的 PDF 紀錄檔
 ├── doc/
 │   ├── eu-doc-red/
 │   │   ├── index.html                      # Phase 1 EU DoC A–Z 目錄
